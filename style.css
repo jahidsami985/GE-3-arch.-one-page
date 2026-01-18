@@ -1,0 +1,49 @@
+header{
+
+    background-color:#fab361 ;
+}
+
+nav{
+    margin:0 auto;
+    max-width: 1440px;
+}
+
+.nav-container{
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+     max-width: 1200px;   
+  margin: 0 auto;      
+  padding: 0 20px
+}
+.logo{
+    font-size: 45px;
+    color: #131313;
+    font-weight: bold;
+   margin-left: 227px;
+   
+}
+a{
+    text-decoration: none;
+    color: #131313;
+}
+
+.menu-items{
+    display: flex;
+    align-items: center;
+
+    gap: 100px;
+ 
+}
+.menu-items li{
+    list-style: none;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 26px;
+
+
+}
+.banner-container{
+   text-align: center;
+}
