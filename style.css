@@ -1,6 +1,6 @@
 header{
 
-    background-color:#fab361 ;
+    background-color:rgb(233, 226, 226);
 }
 
 nav{
@@ -47,3 +47,149 @@ a{
 .banner-container{
    text-align: center;
 }
+.features-container{
+
+display: flex;
+align-items: center;
+justify-content: space-around;
+gap: 24px;
+}
+.bttn{
+    padding: 20px 25px;
+    background-color: #FF900E;
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.imgs{
+    display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap:24px;
+     padding-top: 109px;
+     padding-left: 301px;
+
+}
+
+.txt{
+
+    padding-right: 301px;
+    padding-left: 102px;
+    padding-top: 202px;
+    text-align: center;
+}
+.sec-portion{
+       margin:0 auto;
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+justify-content: space-around;
+
+}
+.img-exp{
+
+    width: 800px;
+    height: 1059px;
+    margin-left: 54px;
+}
+.img-exp button{
+    width: 342px;
+    height: 200px;
+    color: aliceblue;
+    background-color: orange;
+    margin-bottom: 1020px;
+    
+ 
+
+}
+.img-exp img{
+    margin-top: 332px;
+    margin-right: 220px;
+}
+.third-portion-container{
+    margin-top: 130px;
+
+}
+.third-portion-container{
+      margin:0 auto;
+    max-width: 1440px;
+ 
+  
+    
+}
+
+.card-container-third{
+     display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.card{
+        border:#fab361;
+    padding: 36px 46px;
+    text-align: center;
+   margin-right: 20px;
+   border-radius: 5px;
+box-shadow:0px  0px 3px  rgb(164, 163, 163);
+
+}
+
+.div-container{
+          margin:0 auto;
+    max-width: 1440px;
+
+
+}
+.txt-footers{
+    text-align: center;
+    margin-bottom: 50px;
+}
+ .list-sponser{
+    display: flex;
+    justify-content: center;
+    gap:155.5px;
+}
+.list-sponser li {
+  list-style: none;
+
+}
+.div-container p{
+    text-align: center;
+}
+.footer-cards{
+    margin-bottom: 130px;
+}
+.img-button-container{
+    position: relative;
+    max-width: 500px;
+}
+
+.img-exp img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.copy-rights{
+text-align: center;
+padding: 39px 410px;
+font-size: 20px;
+background-color: #fab361;
+margin-top: 130px;
+}
+.txt-2nd h1{
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 30px;
+
+}
+.txt-2nd p{
+    font-size: 16px;
+    line-height: 26px;
+}
+.crds {
+    width: 586px;
+    height: 171px;
+    margin: 30px;
+
+   
+}
+
+  
+
